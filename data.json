@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1798374261992,
+ "updatedAt": 1798374333073,
  "foods": [
   {
    "id": "f1",
@@ -343,10 +343,9 @@
     "p2": {
      "appetite": 3,
      "prefs": [
-      "f30",
-      "f21"
+      "f31"
      ],
-     "updatedAt": 1798374259258
+     "updatedAt": 1798374333073
     }
    },
    "chef": {
