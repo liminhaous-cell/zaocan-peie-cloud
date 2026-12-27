@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>早餐配额分配助手</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .entry-wrap{max-width:640px;margin:0 auto;padding:46px 16px 60px}
+  .entry-card{display:block;text-decoration:none;color:inherit;background:#fff;border-radius:20px;
+    padding:20px 18px;margin-bottom:14px;border:1px solid #eaedf2;box-shadow:0 8px 26px rgba(30,40,60,.07);
+    transition:transform .15s ease,box-shadow .15s ease}
+  .entry-card:active{transform:scale(.985)}
+  .entry-card:hover{box-shadow:0 12px 30px rgba(255,122,69,.18);border-color:#ffd9c6}
+  .entry-top{display:flex;align-items:center;gap:14px}
+  .entry-emoji{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:27px;
+    background:linear-gradient(135deg,#fff,#ffe0cf);box-shadow:0 6px 16px rgba(255,122,69,.18);flex:0 0 auto}
+  .entry-name{font-size:17px;font-weight:800;margin:0 0 3px}
+  .entry-desc{font-size:13px;color:#8a8f98;margin:0;line-height:1.5}
+  .entry-foot{text-align:center;color:#8a8f98;font-size:12px;margin-top:22px;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="ocean" aria-hidden="true">
+<svg viewBox="0 0 1440 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+  <g class="wave-group2">
+    <path d="M0 100 Q 180 62 360 100 T 720 100 T 1080 100 T 1440 100 L1440 200 L0 200 Z" fill="#7fc4e8"/>
+    <path d="M1440 100 Q 1620 62 1800 100 T 2160 100 T 2520 100 T 2880 100 L2880 200 L1440 200 Z" fill="#7fc4e8"/>
+  </g>
+  <g class="wave-group">
+    <path d="M0 118 Q 180 82 360 118 T 720 118 T 1080 118 T 1440 118 L1440 200 L0 200 Z" fill="#a8d9f2"/>
+    <path d="M1440 118 Q 1620 82 1800 118 T 2160 118 T 2520 118 T 2880 118 L2880 200 L1440 200 Z" fill="#a8d9f2"/>
+  </g>
+  <g class="wave-group" style="animation-duration:11s">
+    <path d="M0 138 Q 180 108 360 138 T 720 138 T 1080 138 T 1440 138 L1440 200 L0 200 Z" fill="#d3ecfa"/>
+    <path d="M1440 138 Q 1620 108 1800 138 T 2160 138 T 2520 138 T 2880 138 L2880 200 L1440 200 Z" fill="#d3ecfa"/>
+  </g>
+</svg>
+</div>
+
+<div class="entry-wrap">
+  <header class="app-header" style="justify-content:center;margin-bottom:26px">
+    <div class="logo">🍳</div>
+    <div>
+      <h1>早餐配额分配助手</h1>
+      <p>选一个身份进入</p>
+    </div>
+  </header>
+
+  <a class="entry-card" href="invite.html">
+    <div class="entry-top">
+      <div class="entry-emoji">✍️</div>
+      <div>
+        <div class="entry-name">我是家人 · 填胃口</div>
+        <p class="entry-desc">选日期 → 点自己的名字 → 填胃口和想吃的 → 发送订单</p>
+      </div>
+    </div>
+  </a>
+
+  <a class="entry-card" href="chef.html">
+    <div class="entry-top">
+      <div class="entry-emoji">👨‍🍳</div>
+      <div>
+        <div class="entry-name">我是厨师 · 开始分配</div>
+        <p class="entry-desc">看大家填了什么，勾选今天有的食物，分份、烧制、送餐</p>
+      </div>
+    </div>
+  </a>
+
+  <a class="entry-card" href="admin.html">
+    <div class="entry-top">
+      <div class="entry-emoji">⚙️</div>
+      <div>
+        <div class="entry-name">管理员 · 设置与查看</div>
+        <p class="entry-desc">管食物库、管就餐者、看历史、开云端同步</p>
+      </div>
+    </div>
+  </a>
+
+  <p class="entry-foot">建议把「填胃口」这一页加到手机桌面，下次直接点开<br>三个页面都有独立网址，也可以直接收藏各自的链接</p>
+</div>
+</body>
+</html>
