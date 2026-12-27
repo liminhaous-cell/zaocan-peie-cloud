@@ -44,8 +44,8 @@ function ghApiUrl(){
   return 'https://api.github.com/repos/'+c.owner+'/'+c.repo+'/contents/'+GH_FILE;
 }
 function ghRawUrl(){
-  var c = ghCfg();
-  return 'https://raw.githubusercontent.com/'+c.owner+'/'+c.repo+'/'+c.branch+'/'+GH_FILE+'?t='+Date.now();
+  /* 兜底读取：直接用 Pages 上的同名 data.json（国内可访问；GitHub 的 raw 域名常被墙） */
+  return pageUrl('data.json') + '?t=' + Date.now();
 }
 /* 三个固定网址：取当前页面所在目录 + 文件名 */
 function pageUrl(file){
