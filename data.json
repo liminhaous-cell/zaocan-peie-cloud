@@ -337,24 +337,6 @@
     }
   ],
   "currentDate": "2026-12-28",
-  "records": {
-    "2026-12-28": {
-      "entries": {
-        "p1": {
-          "appetite": 4,
-          "prefs": [
-            "f1",
-            "f1798294020647v1gl"
-          ],
-          "updatedAt": 1798373855182
-        }
-      },
-      "chef": {
-        "avail": null,
-        "picks": {},
-        "assigns": {}
-      }
-    }
-  },
+  "records": {},
   "history": []
 }
