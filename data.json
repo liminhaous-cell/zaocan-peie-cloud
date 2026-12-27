@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": 1798374225631,
+ "updatedAt": 1798374259258,
  "foods": [
   {
    "id": "f1",
@@ -337,6 +337,24 @@
   }
  ],
  "currentDate": "2026-12-28",
- "records": {},
+ "records": {
+  "2026-12-28": {
+   "entries": {
+    "p2": {
+     "appetite": 3,
+     "prefs": [
+      "f30",
+      "f21"
+     ],
+     "updatedAt": 1798374259258
+    }
+   },
+   "chef": {
+    "avail": null,
+    "picks": {},
+    "assigns": {}
+   }
+  }
+ },
  "history": []
 }
